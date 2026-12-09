@@ -1,4 +1,4 @@
-﻿"""
+"""
 Agent Router Service
 Routes queries to appropriate data sources (Vector DB or SQL DB)
 Uses a simple LLM-based approach for compatibility
